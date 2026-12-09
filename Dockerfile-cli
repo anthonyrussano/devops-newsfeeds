@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 COPY certs/ /usr/local/share/ca-certificates/
 COPY scripts/install-packages.sh /usr/local/bin/install-packages
 RUN sh /usr/local/bin/install-packages \
